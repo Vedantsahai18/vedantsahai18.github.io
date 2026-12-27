@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 248" fill="none" stroke="#201e25" stroke-width="1.8" stroke-linejoin="round">
+  <defs>
+    <g id="tile">
+      <path fill="#242029" d="m-46 0 46-23L46 0v8L0 31-46 8Z"/>
+      <path fill="#f7f3ff" d="m-46 0 46-23L46 0 0 23Z"/>
+      <circle r="10" fill="#9678ef" transform="scale(1 .55)"/>
+    </g>
+  </defs>
+  <path d="m200 45 139 76-139 76L61 121ZM61 121h278M200 45v152" stroke-dasharray="4 4"/>
+  <path d="M200 45H80q-19 0-19 19v57m139 76h120q19 0 19-19v-57"/>
+  <circle cx="61" cy="74" r="5" fill="#262330"/>
+  <circle cx="339" cy="165" r="5" fill="#262330"/>
+  <use href="#tile" x="200" y="45"/><use href="#tile" x="200" y="197"/>
+  <use href="#tile" x="66" y="121"/><use href="#tile" x="334" y="121"/>
+  <g transform="translate(200 116) scale(1.38)">
+    <path d="M-46 0 0-23 46 0v9L0 32-46 9Z" fill="#211f27"/>
+    <path d="M-46 0 0-23 46 0 0 23Z" fill="#a389ff"/>
+    <path d="M-18 0Q0-1 0-16 0-1 18 0 0 1 0 16 0 1-18 0Z" fill="#f8f4ff"/>
+  </g>
+</svg>

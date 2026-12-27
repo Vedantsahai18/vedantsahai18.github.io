@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 248" fill="none" stroke="#21201e" stroke-width="1.65" stroke-linejoin="round">
+  <defs>
+    <path id="sheet" d="m-105 0 105-50 105 50L0 50Z"/>
+    <path id="edge" d="M-105 0 0 50 105 0v6L0 56-105 6Z" fill="#26231f"/>
+    <pattern id="mesh" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0v4" stroke-width="1"/></pattern>
+  </defs>
+  <g transform="translate(200 123)">
+    <use href="#sheet" y="52" fill="url(#mesh)"/>
+    <use href="#edge" y="38"/><use href="#sheet" y="38" fill="#ff7444"/>
+    <use href="#edge" y="-5"/><use href="#sheet" y="-5" fill="#ffac82"/>
+    <use href="#edge" y="-48"/><use href="#sheet" y="-48" fill="#fff2e6"/>
+    <path d="M-105-41V38M105-41V38M0 8v80" stroke-dasharray="3 5"/>
+    <g transform="matrix(1 .48 -1 .48 0 -48)" stroke-width="2.2">
+      <path fill="#fc632e" d="M-37-31h25v25h-25z"/>
+      <path d="M-5-27h41M-5-17h32M-37 5H36M-37 15H36M-37 25H9"/>
+    </g>
+  </g>
+</svg>
