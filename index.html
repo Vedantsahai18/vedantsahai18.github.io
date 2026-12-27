@@ -13,7 +13,7 @@
   <meta property="og:url" content="https://vedantsahai18.github.io/">
   <meta property="og:type" content="website">
   <link rel="icon" href="./images/vs.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./css/portfolio.css?v=e0f187b2">
+  <link rel="stylesheet" href="./css/portfolio.css?v=65e97e26">
   <script src="./js/portfolio.js" defer></script>
 </head>
 <body id="home-section">
@@ -55,7 +55,7 @@
         <div class="impact" role="group" aria-label="Selected results">
           <a href="#date-segmentation"><strong>2×</strong>Faster processing with LLM caching</a>
           <a href="#assistant"><strong>100+</strong>Staff served by an AI chatbot</a>
-          <a href="#workflows"><strong>10+</strong>Reusable AI workflow templates</a>
+          <a href="#ai-grading"><strong>68%+</strong>Grade-band acceptance in production</a>
         </div>
         <div class="actions">
           <a class="pill primary" href="mailto:vedantsahai18@gmail.com">Get in touch <svg aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -102,12 +102,12 @@
           <p class="result">100+ staff members · NPS of 67</p>
           <p class="decision">I integrated Gemini Enterprise with a retrieval-augmented generation (RAG) pipeline built with Google ADK and pgvector.</p>
         </article>
-        <article id="workflows" tabindex="-1">
-          <div class="cover sky"><img src="./images/browser.svg" alt=""></div>
-          <span class="label">Julep AI</span>
-          <h3>AI workflows</h3>
-          <p class="result">10+ reusable workflow templates</p>
-          <p class="decision">I built a Python CLI for creating and running workflows. I also cut the time for 2,500 runs from hours to under 45 minutes by migrating from CozoDB to TimescaleDB.</p>
+        <article id="ai-grading" tabindex="-1">
+          <div class="cover sky"><img src="./images/grading.svg" alt=""></div>
+          <span class="label">Distyl AI</span>
+          <h3>AI grading system</h3>
+          <p class="result">68%+ grade-band acceptance in production</p>
+          <p class="decision">I developed an AI agent that grades student submissions across multiple formats.</p>
         </article>
       </div>
     </section>
@@ -116,38 +116,47 @@
       <div class="jobs">
         <details open>
           <summary>
-            <span><strong>Distyl AI</strong>AI Engineer</span>
-            <span class="date">Apr 2025 – Present</span>
+            <span><strong>Distyl AI Inc.</strong>AI Engineer</span>
+            <span class="date">April 2025 – Present</span>
             <svg aria-hidden="true"><use href="#plus"/></svg>
           </summary>
           <ul>
-            <li>Redesigned prior authorization processing using hybrid orchestration with LangGraph and FastAPI.</li>
-            <li>Increased throughput by running stay-level and bed-level guideline selection in parallel.</li>
-            <li>Worked on integrating the AI agent and standardizing grading rubrics. The team reached 69% grade-band acceptance in simulations.</li>
-            <li>Migrated two environments with zero data loss by coordinating cutovers and rollback plans with the client’s engineering team.</li>
+            <li>Delivered an NPS of 67 for an internal AI chatbot serving 100+ staff members by integrating Gemini Enterprise with a RAG pipeline built using Google ADK and pgvector, developed over Gemini Enterprise</li>
+            <li>Achieved 68%+ grade-band acceptance in production by developing an agentic AI system that grades student submissions across multiple formats.</li>
+            <li>Owned engineering delivery of a $500K H1 2026 contract by redesigning prior authorization processing with hybrid orchestration using LangGraph and FastAPI.</li>
+            <li>Increased processing speed by 2× and reduced database errors by 50% for an AI-powered date segmentation system by caching LLM responses with Redis and Amazon Aurora DB.</li>
+            <li>Migrated 2 critical environments with zero data loss by leading a client AI platform’s infrastructure transition through coordinated cutovers, rollback planning, and client engineering collaboration.</li>
           </ul>
         </details>
         <details>
           <summary>
-            <span><strong>Julep AI</strong>Machine Learning Engineer</span>
-            <span class="date">Oct 2024 – Apr 2025</span>
+            <span><strong>Julep AI Inc.</strong>Machine Learning Engineer</span>
+            <span class="date">Oct 2024 – April 2025</span>
             <svg aria-hidden="true"><use href="#plus"/></svg>
           </summary>
           <ul>
-            <li>Launched Browser Use so AI agents could automate browser tasks.</li>
-            <li>Developed 10+ reusable AI workflow templates and a Python command-line tool for creating and running workflows.</li>
+            <li>Boosted user engagement by 15% within one month of launching Browser Use, enabling AI agents to automate browser tasks.</li>
+            <li>Reduced execution time for 2,500 AI workflow runs from hours to under 45 minutes by migrating from CozoDB to TimescaleDB</li>
+            <li>Developed 10+ reusable AI workflow templates and a Python CLI to simplify workflow creation and execution for developers.</li>
           </ul>
+          <details class="contributions">
+            <summary>GitHub contributions (4) <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <a href="https://github.com/julep-ai/julep/pull/1268" target="_blank" rel="noopener">Web search for AI agents <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://github.com/julep-ai/julep/pull/1013" target="_blank" rel="noopener">Retrieval diversity using MMR <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://github.com/julep-ai/julep/pull/1098" target="_blank" rel="noopener">Document metadata filtering and tests <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://github.com/julep-ai/julep/pull/1132" target="_blank" rel="noopener">CLI watch mode for automatic file sync <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </details>
         </details>
         <details>
           <summary>
             <span><strong>JPMorgan Chase &amp; Co.</strong>AIML Summer Associate</span>
-            <span class="date">Jun – Aug 2023</span>
+            <span class="date">Jun 2023 – Aug 2023</span>
             <svg aria-hidden="true"><use href="#plus"/></svg>
           </summary>
           <ul>
-            <li>Improved the transaction detection rate by 100–150 basis points using online machine learning with XGBoost.</li>
-            <li>Reached 90% accuracy with a TabNet neural network trained to benchmark the existing XGBoost transaction risk model.</li>
-            <li>Reached 95% code coverage for the feature engineering pipeline by building automated tests with pytest.</li>
+            <li>Improved the Transaction Detection Rate (TDR) by 100-150 basis points by implementing the Online ML XGBoost algorithm.</li>
+            <li>Attained 90% accuracy by training a TabNet neural network to benchmark the existing XGBoost transaction risk model.</li>
+            <li>Reached 95% code coverage by developing an automated pytest framework for the transaction risk model’s feature engineering pipeline.</li>
           </ul>
         </details>
         <details class="earlier">
@@ -163,30 +172,30 @@
               <svg aria-hidden="true"><use href="#plus"/></svg>
             </summary>
             <ul>
-              <li>Scaled the meter data management backend to support up to 20,000 connected devices using AWS Timestream.</li>
-              <li>Developed software for analyzing smart meter data using Apache Flink and a custom machine learning model.</li>
+              <li>Developed Evidence, a Meter Data Management &amp; Analytics (MDMS) software with a latency of less than 90ms, by leveraging ITRON, Sensus Xylem, and Siemens data streams, powered by AWS, Apache Flink, and a custom ML model.</li>
+              <li>Scaled a Flask + AWS Timestream backend to support up to 20,000 IoT devices for MDMS over Grafana.</li>
             </ul>
           </details>
           <details>
             <summary>
-              <span><strong>Sync Energy AI</strong>Machine Learning Research Intern</span>
-              <span class="date">Jul 2020 – Sep 2021</span>
+              <span><strong>Sync Energy AI</strong>ML Research Intern</span>
+              <span class="date">Jul 2020 – Sept 2021</span>
               <svg aria-hidden="true"><use href="#plus"/></svg>
             </summary>
             <ul>
-              <li>Mapped connections between 150+ variables across 500+ wildfire research papers using Neo4j.</li>
-              <li>Reached 83% accuracy in estimating utility pole locations from Google Street View images using Mask R-CNN.</li>
+              <li>Improved accuracy to 83% in estimating the locations of utility poles from Google Street View images by employing Mask R-CNN and Image Processing.</li>
+              <li>Constructed a knowledge graph of 500+ wildfire papers, utilizing Neo4j to identify 150+ interconnected variables.</li>
             </ul>
           </details>
           <details>
             <summary>
               <span><strong>Mumbai International Airport Ltd.</strong>Software Developer Intern</span>
-              <span class="date">Jun – Jul 2019</span>
+              <span class="date">Jun 2019 – Jul 2019</span>
               <svg aria-hidden="true"><use href="#plus"/></svg>
             </summary>
             <ul>
-              <li>Connected the airport’s airside safety management and incident monitoring systems.</li>
-              <li>Automated flight data collection with scheduled Python and shell scripts.</li>
+              <li>Augmented system efficiency by 10% by unifying the Airside Safety Management Application (AngularJS and Microsoft SQL Server framework system) with the Incident Monitoring System (Microsoft SQL Server database and .NET system).</li>
+              <li>Scheduled Python-Shell scripts using Crontab to send SOAP requests to the Flight Feed server, retrieve XML data, and store it in a .txt file.</li>
             </ul>
           </details>
         </details>
