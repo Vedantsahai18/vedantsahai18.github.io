@@ -13,7 +13,7 @@
   <meta property="og:url" content="https://vedantsahai18.github.io/">
   <meta property="og:type" content="website">
   <link rel="icon" href="./images/vs.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./css/portfolio.css">
+  <link rel="stylesheet" href="./css/portfolio.css?v=e0f187b2">
   <script src="./js/portfolio.js" defer></script>
 </head>
 <body id="home-section">
@@ -32,11 +32,13 @@
     <div class="wrap bar">
       <a class="logo" href="#home-section" aria-label="Vedant Sahai, home"><img src="./images/vs.svg" width="54" height="34" alt=""></a>
       <nav id="nav" aria-label="Main">
+        <a href="#about-section">About</a>
         <a href="#work">Work</a>
         <a href="#experience-section">Experience</a>
+        <a href="#skills-section">Skills</a>
         <a href="#education-section">Education</a>
         <a href="#project-section">Projects</a>
-        <a href="#about-section">About</a>
+        <a href="#publication">Publications</a>
         <a href="#contact-section">Contact</a>
       </nav>
       <a class="pill resume" href="./Vedant_Sahai_Resume.pdf" target="_blank" rel="noopener" aria-label="Open resume PDF in a new tab">Resume <svg aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -72,6 +74,14 @@
           </g>
         </svg>
         <img src="./images/vedant-sahai.webp" width="900" height="1350" fetchpriority="high" alt="Vedant Sahai">
+      </div>
+    </section>
+
+    <section class="block split" id="about-section" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <div class="bio">
+        <p>I build generative AI applications and LLM&#8209;powered agents that automate business workflows.</p>
+        <p>I work directly with customers to define requirements, then partner with product and engineering teams to build, test, and deploy AI systems at scale in production.</p>
       </div>
     </section>
 
@@ -140,7 +150,64 @@
             <li>Reached 95% code coverage for the feature engineering pipeline by building automated tests with pytest.</li>
           </ul>
         </details>
+        <details class="earlier">
+          <summary class="pill">
+            <span class="show-roles">Show 3 earlier roles</span>
+            <span class="hide-roles">Hide earlier roles</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <details>
+            <summary>
+              <span><strong>Plexflo</strong>Machine Learning Engineer</span>
+              <span class="date">Oct 2021 – Jul 2022</span>
+              <svg aria-hidden="true"><use href="#plus"/></svg>
+            </summary>
+            <ul>
+              <li>Scaled the meter data management backend to support up to 20,000 connected devices using AWS Timestream.</li>
+              <li>Developed software for analyzing smart meter data using Apache Flink and a custom machine learning model.</li>
+            </ul>
+          </details>
+          <details>
+            <summary>
+              <span><strong>Sync Energy AI</strong>Machine Learning Research Intern</span>
+              <span class="date">Jul 2020 – Sep 2021</span>
+              <svg aria-hidden="true"><use href="#plus"/></svg>
+            </summary>
+            <ul>
+              <li>Mapped connections between 150+ variables across 500+ wildfire research papers using Neo4j.</li>
+              <li>Reached 83% accuracy in estimating utility pole locations from Google Street View images using Mask R-CNN.</li>
+            </ul>
+          </details>
+          <details>
+            <summary>
+              <span><strong>Mumbai International Airport Ltd.</strong>Software Developer Intern</span>
+              <span class="date">Jun – Jul 2019</span>
+              <svg aria-hidden="true"><use href="#plus"/></svg>
+            </summary>
+            <ul>
+              <li>Connected the airport’s airside safety management and incident monitoring systems.</li>
+              <li>Automated flight data collection with scheduled Python and shell scripts.</li>
+            </ul>
+          </details>
+        </details>
       </div>
+    </section>
+    <section id="skills-section" class="block split" aria-labelledby="skills-title">
+      <h2 id="skills-title">Technical Skills</h2>
+      <dl class="skills">
+        <div>
+          <dt>AI &amp; retrieval</dt>
+          <dd>Google ADK, Gemini Enterprise, LangGraph, pgvector, PyTorch, XGBoost</dd>
+        </div>
+        <div>
+          <dt>Backend &amp; data</dt>
+          <dd>Python, FastAPI, PostgreSQL, Redis, TimescaleDB</dd>
+        </div>
+        <div>
+          <dt>Infrastructure</dt>
+          <dd>AWS, Google Cloud, Docker, Kubernetes, GitHub Actions</dd>
+        </div>
+      </dl>
     </section>
     <section id="education-section" class="block split" aria-labelledby="education-title">
       <h2 id="education-title">Education</h2>
@@ -177,27 +244,24 @@
         </a>
       </div>
     </section>
-    <section class="block split" id="about-section">
-      <div class="about-title">
-        <h2>About me</h2>
-        <img src="./images/vedant-at-distyl.jpg" loading="lazy" width="1440" height="960" alt="">
-      </div>
-      <div class="bio">
-        <p>I’m an AI engineer at Distyl AI. Previously, I worked at Julep AI and JPMorgan Chase.</p>
-        <p>At Distyl, I worked with client product and engineering teams on API contracts, sample requests, testing plans, and production requirements.</p>
-        <div id="skills-section">
-          <h3>Technical skills</h3>
-          <dl>
-            <dt>AI &amp; retrieval</dt><dd>Google ADK, Gemini Enterprise, LangGraph, pgvector, PyTorch, XGBoost</dd>
-            <dt>Backend &amp; data</dt><dd>Python, FastAPI, PostgreSQL, Redis, TimescaleDB</dd>
-            <dt>Infrastructure</dt><dd>AWS, Google Cloud, Docker, Kubernetes, GitHub Actions</dd>
-          </dl>
-        </div>
-        <div id="publication">
-          <h3>Publication</h3>
-          <p>Leveraging Deep Learning and IoT for Monitoring COVID19 Safety Guidelines Within College Campus</p>
-          <p>Advanced Computing · Springer, 2021</p>
-        </div>
+    <section class="block split" id="publication" aria-labelledby="papers-title">
+      <h2 id="papers-title">Publications</h2>
+      <div class="repos papers">
+        <a href="https://www.semanticscholar.org/paper/50b12c52e4530683cea1c7125cedf0a6445b71da" target="_blank" rel="noopener">
+          <strong>Leveraging Deep Learning and IoT for Monitoring COVID19 Safety Guidelines Within College Campus</strong>
+          <small>Advanced Computing · Springer · 2021 · View on Semantic Scholar</small>
+          <svg aria-hidden="true"><use href="#arrow"/></svg>
+        </a>
+        <a href="https://doi.org/10.1109/ICECA49313.2020.9297380" target="_blank" rel="noopener">
+          <strong>Knowledge Mining for Defining Systemic Engineering Practices</strong>
+          <small>ICECA · IEEE · 2020</small>
+          <svg aria-hidden="true"><use href="#arrow"/></svg>
+        </a>
+        <a href="https://doi.org/10.1109/ICAC347590.2019.9089839" target="_blank" rel="noopener">
+          <strong>Home Security System using IOT and AWS Cloud Services</strong>
+          <small>ICAC3 · IEEE · 2019</small>
+          <svg aria-hidden="true"><use href="#arrow"/></svg>
+        </a>
       </div>
     </section>
   </main>

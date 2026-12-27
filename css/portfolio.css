@@ -28,7 +28,7 @@ header { position:sticky; top:0; background:var(--paper); z-index:3; border-bott
 .bar,nav,.pill,.social,.actions,.email,.end { display:flex; align-items:center }
 .bar { min-height:var(--bar); justify-content:space-between; gap:20px }
 .logo { padding-block:5px }
-nav { gap:clamp(21px,3vw,44px); padding-left:60px }
+nav { gap:clamp(18px,2.3vw,36px); padding-left:40px }
 nav a,.pill,.end a { font-size:15px; font-weight:500; letter-spacing:0 }
 nav a,.end a { padding-block:10px }
 nav a[aria-current],nav a:hover,.repos a:hover strong,.jobs summary:hover strong { color:#b7350e }
@@ -60,6 +60,7 @@ h1 span,footer h2 span,.nodes { color:var(--accent) }
 .block { border-top:1px solid var(--line); padding-block:clamp(55px,6vw,85px) }
 h2 { font-size:clamp(34px,3.45vw,49px); font-weight:550; display:flex; align-items:center; gap:.33em }
 main h2::before { content:""; display:block; width:.5em; height:.5em; background:repeating-conic-gradient(var(--accent) 0deg 15deg,transparent 15deg 30deg); border-radius:50% }
+#about-section { padding-block:clamp(35px,3.4vw,51px) }
 #work { padding-top:clamp(35px,3.4vw,51px) }
 .cases { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(16px,2vw,28px); margin-top:30px; align-items:start }
 summary { cursor:pointer; list-style:none }
@@ -83,11 +84,16 @@ strong { display:block; font-size:clamp(22px,1.97vw,28px); font-weight:550; lett
 .split { display:grid; grid-template-columns:35% 1fr; align-items:start }
 .jobs details,.repos a { border-bottom:1px solid var(--line); padding:26px 0 }
 .jobs details:first-child,.repos a:first-child { padding-top:0 }
-.jobs details:last-child,.repos a:last-child { border:0; padding-bottom:0 }
+.jobs details:last-of-type,.repos a:last-child { border:0; padding-bottom:0 }
 .jobs summary { display:grid; grid-template-columns:1fr auto auto; gap:20px; align-items:center }
 .jobs strong,.repos strong { margin-bottom:5px; overflow-wrap:anywhere }
 .jobs summary svg,.repos svg { width:23px; height:23px; color:var(--ink); transition:transform .2s }
-.jobs [open] summary svg { transform:rotate(45deg) scale(.7) }
+.jobs [open] > summary svg { transform:rotate(45deg) scale(.7) }
+.earlier > summary.pill { display:flex; width:fit-content; color:var(--ink); border-color:#abaea8 }
+.earlier > summary.pill:hover { color:#b7350e; border-color:currentColor }
+.earlier > summary.pill svg { width:18px; height:18px; color:currentColor }
+.earlier[open] > summary.pill svg { transform:rotate(180deg) }
+.earlier[open] .show-roles,.earlier:not([open]) .hide-roles { display:none }
 ul { padding:18px 24px 0 20px }
 li { padding-left:6px; max-width:66ch }
 li::marker { color:var(--accent) }
@@ -95,12 +101,14 @@ li::marker { color:var(--accent) }
 .repos svg { grid-area:1 / 2 }
 .repos a:hover svg { transform:translate(2px,-2px) }
 .email { width:fit-content; gap:.55em }
-.about-title img { width:82%; height:auto; aspect-ratio:5/4; object-fit:cover; border-radius:18px; margin-top:32px }
 .bio { font-size:17px }
-.bio>p:first-child { color:var(--ink); font-size:clamp(22px,1.95vw,28px); letter-spacing:-.02em; line-height:1.36 }
-.bio>div { padding-top:31px; margin-top:31px; border-top:1px solid var(--line) }
+.bio>p:first-child { color:var(--ink); font-size:clamp(22px,1.95vw,28px); letter-spacing:-.02em; line-height:1.36; text-wrap:balance }
 h3 { font-size:25px; font-weight:550; margin-bottom:20px; color:var(--ink); letter-spacing:-.02em }
-dl { display:grid; grid-template-columns:155px 1fr; gap:12px }
+#skills-title { padding-right:16px }
+.skills { color:var(--muted) }
+.skills > div { display:grid; grid-template-columns:155px 1fr; gap:12px; align-items:baseline }
+.skills > div + div { border-top:1px solid var(--line); margin-top:19px; padding-top:19px }
+.skills dt { font-size:18px; letter-spacing:-.015em }
 dt,b { font-weight:550; color:var(--ink) }
 footer { background:var(--ink); color:var(--paper); padding:clamp(60px,7vw,96px) 0 25px }
 footer h2 { display:block; font-size:clamp(48px,6vw,88px) }
@@ -124,7 +132,6 @@ footer a:hover { color:#ff9772 }
   nav { padding-left:0; gap:16px }
   .resume { padding-inline:15px; height:40px; gap:8px }
   .split { grid-template-columns:1fr; gap:35px }
-  .about-title img { width:100%; max-height:340px; object-position:center 26%; margin-top:25px }
   .cover { border-radius:12px; margin-bottom:14px }
   .cases h3 { font-size:20px }
   .decision { font-size:15px }
@@ -171,8 +178,7 @@ footer a:hover { color:#ff9772 }
   .repos a { gap:4px 12px }
   .repos span { grid-column:1/-1 }
   .split { gap:27px }
-  dl { grid-template-columns:auto; gap:2px }
-  dd:not(:last-child) { margin-bottom:13px }
+  .skills > div { grid-template-columns:1fr; gap:3px }
   .bio { font-size:16px }
   .end { gap:14px; flex-wrap:wrap }
   .end a { font-size:14px }
@@ -193,6 +199,10 @@ footer a:hover { color:#ff9772 }
 .impact a:hover strong,.impact a:focus-visible strong { color:#b7350e }
 .repos small { color:var(--muted); font:12px/1.5 var(--mono); margin-top:8px; grid-column:1/-1 }
 .repos a:hover small { color:#a43813 }
+.papers strong { font-size:clamp(19px,1.6vw,23px); line-height:1.35; margin:0; text-wrap:pretty }
+.papers a { column-gap:18px }
+.papers svg { color:#a43813; margin-top:3px }
+.papers a:is(:hover,:focus-visible) strong { text-decoration:underline; text-underline-offset:4px }
 @media (max-width:950px) {
   .impact a { font-size:13px }
   .impact a+a { padding-left:12px }
@@ -227,10 +237,15 @@ footer a:hover { color:#ff9772 }
 .degrees p { grid-column:1 / -1; color:var(--muted) }
 .degrees p:first-of-type { color:var(--ink); font-weight:500 }
 .degrees p+p { font-size:15px }
-@media (min-width:701px) and (max-width:1000px) {
-  nav { gap:clamp(10px,1.8vw,17px); padding:0 }
+@media (min-width:701px) and (max-width:1050px) {
+  nav { gap:clamp(8px,calc(5vw - 27px),18px); padding:0 }
   nav a { font-size:14px }
   .bar { gap:10px }
+}
+@media (min-width:701px) and (max-width:760px) {
+  .bar { width:95% }
+  .resume { padding-inline:10px }
+  .logo img { width:44px }
 }
 @media (max-width:700px) {
   .degrees article { grid-template-columns:1fr }
